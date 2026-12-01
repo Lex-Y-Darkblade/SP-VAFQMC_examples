@@ -4,7 +4,7 @@ This repository contains the calculation scripts, Hamiltonian integrals, and opt
 
 ## PyNQS
 
-The calculations use PyNQS, PyTorch, and PySCF. The PyNQS extensions must support 64 spin orbitals for N2 and Fe2S2 and 128 for Fe4S4. The SP-VAFQMC implementation used in the paper is awaiting synchronization with the [public PyNQS repository](https://github.com/Quantum-Chemistry-Group-BNU/PyNQS).
+The calculations use PyNQS, PyTorch, and PySCF. The SP-VAFQMC implementation used in the paper is awaiting synchronization with the [public PyNQS repository](https://github.com/Quantum-Chemistry-Group-BNU/PyNQS).
 
 Git LFS tracks the Hamiltonian and checkpoint files (`.pth`).
 
